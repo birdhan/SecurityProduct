@@ -339,6 +339,8 @@
   
 - [honeyhttpd](https://github.com/bocajspear1/honeyhttpd) - 基于 Python 的 Web 服务器蜜罐构建工具
   
+- [Krawl](https://github.com/BlessedRebuS/Krawl) - 可定制的 Web 蜜罐，通过虚假网页、假凭据和金丝雀令牌识别攻击者与爬虫
+  
 - [phpmyadmin_honeypot](https://github.com/gfoss/phpmyadmin_honeypot) - - 简单有效的 phpMyAdmin 蜜罐
   
 - [shockpot](https://github.com/threatstream/shockpot) - 检测 Shell Shock 利用尝试的 Web 应用蜜罐
